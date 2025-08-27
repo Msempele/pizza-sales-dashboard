@@ -9,7 +9,7 @@ The goal is to identify sales trends, customer preferences, and revenue drivers 
 
 ## 📑 Dataset  
 
-The dataset used is **`Pizza Sales.xlsx`** with the following key sheet:  
+The dataset used is **`pizza_sales.csv`** with the following key sheet:  
 
 ### `pizza_sales`  
 | Column | Description |
@@ -33,8 +33,7 @@ The dataset used is **`Pizza Sales.xlsx`** with the following key sheet:
 
 ## ⚙️ Tools Used  
 - **Excel** → Data cleaning, pivot tables, charts, and dashboard design  
-- **Slicers & Timelines** → For interactivity  
-- *(Optional: Can be expanded with Power BI, SQL, or Python for automation)*  
+- **Slicers & Timelines** → For interactivity   
 
 ---
 
@@ -91,12 +90,9 @@ The dataset used is **`Pizza Sales.xlsx`** with the following key sheet:
 ---
 
 ## 🖼️ Dashboard Preview  
-*(Insert a screenshot here for GitHub viewers)*  
-`![Dashboard Preview](images/dashboard.png)`  
+<img width="1317" height="755" alt="image" src="https://github.com/user-attachments/assets/3f752da8-dc28-450f-9678-57dda4ff0772" />
+ 
 
 ---
 
-## 🚀 How to Use  
-1. Clone the repo:  
-   ```bash
-   git clone https://github.com/your-username/pizza-sales-dashboard.git
+
